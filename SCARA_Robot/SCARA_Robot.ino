@@ -1,6 +1,5 @@
 /*
    Arduino based SCARA Robot 
-   by Dejan, www.HowToMechatronics.com
    AccelStepper: http://www.airspayce.com/mikem/arduino/AccelStepper/index.html
 
 */
