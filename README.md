@@ -26,3 +26,8 @@ Arduino IDE | Processing IDE | C/C++ | CAD Modelling | 3D Printing | Stepper Mot
 
 ## Acknowledgements
 This project was developed with reference to the educational SCARA robotic arm resources provided by HowToMechatronics. The implementation involved adapting the hardware assembly and modifying the control software to suit our project requirements.
+
+## STL Files
+If anyone is interested in obtaining the STL files for the 3D-printed parts used in this project, feel free to contact me via email:
+
+**Email:** en23me304095@gmail.com
